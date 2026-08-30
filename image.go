@@ -215,7 +215,7 @@ func (i *Image) Resize(width, height int) *Image {
 		return i
 	}
 
-	if width == i.width || height == i.height || (width == 0 && height == 0) {
+	if (width == 0 && height == 0) || (width == i.width && height == i.height) {
 		return i
 	}
 
